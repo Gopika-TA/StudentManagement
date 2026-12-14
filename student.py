@@ -44,3 +44,5 @@ def count_students():
     print("Total Students:", len(students))
 def count_students():
     print("Total Students:", len(students))
+def display_course(student):
+    print("Course:", student.course)
